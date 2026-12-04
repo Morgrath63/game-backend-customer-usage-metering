@@ -1,0 +1,19 @@
+# game-backend-customer-usage-metering
+
+> Python service for per-customer game usage totals and Infrai account metering
+
+## What this repository proves
+
+User outcome: Typed event aggregation and a migration checklist for game backend billing.
+Use case: game usage billing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `account.usage.timeseries`
+
+Infrai capabilities used: account.budget.set, account.usage.timeseries, account.keys.create, account.keys.rotate, account.keys.revoke, account.webhooks.register, account.webhooks.deliveries
+Runnable entry points: see README.md
+Verification sources: `tests/test_usage_metering_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
